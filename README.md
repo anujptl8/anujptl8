@@ -50,7 +50,7 @@
 
 ### 💼 Experience
 
-**Software Engineer | Mastek Ltd.**
+**Software Engineer | Ex - Mastek Ltd.**
 
 - Developed and maintained RESTful APIs using C# and ASP.NET Core.
 - Worked with Entity Framework Core and Microsoft SQL Server.
