@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Anuj Patil 👋
 
-<!--
-**anujptl8/anujptl8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer | .NET Developer
 
-Here are some ideas to get you started:
+Software Engineer specializing in C#, ASP.NET Core, Web API and SQL Server, with experience building and maintaining enterprise applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+**Backend:** C#, .NET, ASP.NET Core, ASP.NET MVC, Web API, Entity Framework Core
+
+**Frontend:** Angular, TypeScript, JavaScript, HTML, CSS, Bootstrap
+
+**Database:** Microsoft SQL Server, SQL
+
+**Tools & Testing:** Git, GitHub, Visual Studio, VS Code, Postman, NUnit, Jest, Azure DevOps
+
+### 💼 Experience
+
+**Software Engineer | Ex - Mastek Ltd.**
+
+Worked on enterprise application development, building and maintaining ASP.NET Core APIs, integrating database operations, writing unit tests, and contributing to Angular-based frontend development.
+
+### 🚀 Projects
+
+- **[CarPulse](https://github.com/anujptl8/CarPulse)** – A C# project focused on automotive application development.
+- **[Smart Irrigation](https://github.com/anujptl8/Smart-Irrigation-using-Machine-Learning-master)** – A machine learning-based smart irrigation system.
+- **[Winget Update Wrapper](https://github.com/anujptl8/winget-update-wrapper)** – A PowerShell wrapper for managing Windows package updates using Winget.
+
+### 📜 Certification
+
+- OutSystems Associate Reactive Developer
+---
+
+*Building, learning, and improving one project at a time.*
