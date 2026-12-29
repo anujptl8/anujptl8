@@ -21,17 +21,28 @@
 
 ---
 
+
 ### 🛠️ Tech Stack
 
 **Languages & Frameworks**
 
-<p>   <img src="[https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,html,css,bootstrap](https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,html,css,bootstrap)" /> </p>
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,html,css,bootstrap" alt="C#, .NET, Angular, TypeScript, JavaScript, HTML, CSS, Bootstrap" />
+</p>
 
 **Database, Tools & Platforms**
 
-<p>   <img src="[https://skillicons.dev/icons?i=azure,git,github,visualstudio,vscode,postman](https://skillicons.dev/icons?i=azure,git,github,visualstudio,vscode,postman)" /> </p>
+<p>
+  <img src="https://skillicons.dev/icons?i=azure,git,github,visualstudio,vscode,postman" alt="Azure, Git, GitHub, Visual Studio, VS Code, Postman" />
+</p>
 
-<p>   <img src="[https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)" />   <img src="[https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white](https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)" />   <img src="[https://img.shields.io/badge/NUnit-25A162?style=for-the-badge&logoColor=white](https://img.shields.io/badge/NUnit-25A162?style=for-the-badge\&logoColor=white)" />   <img src="[https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white](https://img.shields.io/badge/Jest-C21325?style=for-the-badge\&logo=jest\&logoColor=white)" /> </p>
+<p>
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
+  <img src="https://img.shields.io/badge/NUnit-25A162?style=for-the-badge&logoColor=white" alt="NUnit" />
+  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest" />
+</p>
+
 
 ---
 
