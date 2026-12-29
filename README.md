@@ -1,10 +1,12 @@
 <!-- Animated Header -->
 
+
 <p align="center">
-&#x20; <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=.NET+Developer;C%23+%7C+ASP.NET+Core+%7C+Web+API;Building+Backend+Applications;Always+Learning+%26+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=23\&pause=1000\&color=70A5FD\&center=true\&vCenter=true\&width=750\&lines=.NET+Developer;C%23+%7C+ASP.NET+Core+%7C+Web+API;Building+Backend+Applications;Always+Learning+%26+Building)" alt=".NET Developer" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=23&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Software+Engineer;C%23+%7C+.NET+%7C+ASP.NET+Core;Angular+%7C+TypeScript+%7C+SQL+Server;Building+Software+%26+Exploring+Ideas;Forever+Curious+%7C+Forever+Tinkering" alt="Software Engineer | .NET Developer" />
 </p>
 
 <h3 align="center">Software Engineer | .NET Developer</h3>
+
 
 <p align="center">   <img src="[https://img.shields.io/badge/Focus-Backend%20Development-70A5FD?style=flat-square](https://img.shields.io/badge/Focus-Backend%20Development-70A5FD?style=flat-square)" />   <img src="[https://img.shields.io/badge/Experience-Enterprise%20Applications-70A5FD?style=flat-square](https://img.shields.io/badge/Experience-Enterprise%20Applications-70A5FD?style=flat-square)" />   <img src="[https://img.shields.io/badge/Location-India-70A5FD?style=flat-square](https://img.shields.io/badge/Location-India-70A5FD?style=flat-square)" /> </p>
 
